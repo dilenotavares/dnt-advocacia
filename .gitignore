@@ -1,4 +1,7 @@
-# Ignora todos os arquivos com extensão .txt
+# Ignora toda a pasta e tudo que está dentro dela (incluindo os .md)
+arquivos_md
+
+# Ignora todos os arquivos com extensão .md
 *.md
 
 # Logs
