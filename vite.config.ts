@@ -14,6 +14,17 @@ export default defineConfig(({ mode }) => {
         'process.env.API_KEY': JSON.stringify(env.GEMINI_API_KEY),
         'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY)
       },
+      build: {
+        rollupOptions: {
+          input: {
+            main: path.resolve(__dirname, 'index.html'),
+            sobre: path.resolve(__dirname, 'sobre.html'),
+            servicos: path.resolve(__dirname, 'servicos.html'),
+            depoimentos: path.resolve(__dirname, 'depoimentos.html'),
+            contato: path.resolve(__dirname, 'contato.html'),
+          },
+        },
+      },
       resolve: {
         alias: {
           '@': path.resolve(__dirname, '.'),
